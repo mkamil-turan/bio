@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Large data files
+*.fasta
+*.fa
+*.fastq
+*.fq
+
+# Environment
+.env
