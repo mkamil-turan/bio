@@ -91,3 +91,4 @@ bio/
 ## Katkıda Bulunma
 
 Bu proje henüz geliştirme aşamasındadır. Hatalar veya eksik özellikler olabilir.
+# bio
